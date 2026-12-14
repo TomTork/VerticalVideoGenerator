@@ -72,7 +72,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--music-fade", type=float, default=1.0)
     parser.add_argument("--banner", help="Coloured headline banner text.")
     parser.add_argument("--banner-start", type=float, default=10.0)
-    parser.add_argument("--watermark", help="Semi-transparent bottom line, e.g. tsystem.pro.")
+    parser.add_argument("--watermark", help="Semi-transparent bottom line, e.g. trade-system.com.")
     parser.add_argument("--watermark-start", type=float, default=10.0)
     parser.add_argument("--qr", type=Path, help="QR image shown at the end.")
     parser.add_argument("--qr-link", default="", help="Link printed under the QR code.")
@@ -578,11 +578,11 @@ def run_self_test() -> int:
             width=1080,
             height=1920,
             duration=30.0,
-            banner="TSystem.pro",
+            banner="Trade-System.com",
             banner_start=10.0,
-            watermark="tsystem.pro",
+            watermark="trade-system.com",
             watermark_start=10.0,
-            qr_link="tsystem.pro",
+            qr_link="trade-system.com",
             qr_tail=5.0,
             outro_text="Смотри продолжение на сайте",
         )
